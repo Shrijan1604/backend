@@ -1,0 +1,5 @@
+{
+  "sourceAccountNumber": "REPLACE_WITH_SOURCE_ACCOUNT_NUMBER",
+  "destinationAccountNumber": "REPLACE_WITH_DESTINATION_ACCOUNT_NUMBER",
+  "amount": 750.00
+}
