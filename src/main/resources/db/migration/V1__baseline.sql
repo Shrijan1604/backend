@@ -1,0 +1,1 @@
+-- Baseline: existing tables (accounts, users, transactions) managed by prior ddl-auto=update
